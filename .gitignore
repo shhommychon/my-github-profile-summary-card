@@ -80,10 +80,6 @@ web_modules/
 .next
 out
 
-# Nuxt.js build / generate output
-.nuxt
-dist
-
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
@@ -115,6 +111,19 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
+# Ignore output
+profile-summary-card-output/
 
-#ctag
+# ctag
 tags
+tags.*
+
+# vercel files
+.vercel
+
+# Ignore built ts files
+lib/**/*
+tests/runner/*
+
+# Ignore jest report
+junit.xml
